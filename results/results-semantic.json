@@ -1,0 +1,811 @@
+{
+ "stats": {
+  "fts": 15,
+  "sem": 4,
+  "hybrid": 18,
+  "n": 100,
+  "no_gold": 0
+ },
+ "detail": [
+  {
+   "task_id": "task-129665",
+   "gold_rid": 129665,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 1,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-314098",
+   "gold_rid": 314098,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-271771",
+   "gold_rid": 271771,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-169212",
+   "gold_rid": 169212,
+   "fts_hit": true,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-56136",
+   "gold_rid": 56136,
+   "fts_hit": true,
+   "sem_hit": false,
+   "fts_n": 2,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-6140",
+   "gold_rid": 6140,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-1942",
+   "gold_rid": 1942,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-152722",
+   "gold_rid": 152722,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-190786",
+   "gold_rid": 190786,
+   "fts_hit": true,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-8040",
+   "gold_rid": 8040,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-217901",
+   "gold_rid": 217901,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-197780",
+   "gold_rid": 197780,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-124987",
+   "gold_rid": 124987,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 2,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-198746",
+   "gold_rid": 198746,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-277",
+   "gold_rid": 277,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-36125",
+   "gold_rid": 36125,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-147135",
+   "gold_rid": 147135,
+   "fts_hit": false,
+   "sem_hit": true,
+   "fts_n": 3,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-159313",
+   "gold_rid": 159313,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 4,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-220150",
+   "gold_rid": 220150,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-311042",
+   "gold_rid": 311042,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-123699",
+   "gold_rid": 123699,
+   "fts_hit": true,
+   "sem_hit": false,
+   "fts_n": 5,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-158355",
+   "gold_rid": 158355,
+   "fts_hit": true,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-282466",
+   "gold_rid": 282466,
+   "fts_hit": true,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-128383",
+   "gold_rid": 128383,
+   "fts_hit": true,
+   "sem_hit": true,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-120423",
+   "gold_rid": 120423,
+   "fts_hit": true,
+   "sem_hit": false,
+   "fts_n": 2,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-314373",
+   "gold_rid": 314373,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-85519",
+   "gold_rid": 85519,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 1,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-304351",
+   "gold_rid": 304351,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-242635",
+   "gold_rid": 242635,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-136291",
+   "gold_rid": 136291,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-101894",
+   "gold_rid": 101894,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-24593",
+   "gold_rid": 24593,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-9462",
+   "gold_rid": 9462,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-242588",
+   "gold_rid": 242588,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-128035",
+   "gold_rid": 128035,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 1,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-247632",
+   "gold_rid": 247632,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-128065",
+   "gold_rid": 128065,
+   "fts_hit": true,
+   "sem_hit": false,
+   "fts_n": 3,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-35361",
+   "gold_rid": 35361,
+   "fts_hit": true,
+   "sem_hit": false,
+   "fts_n": 7,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-209349",
+   "gold_rid": 209349,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-143517",
+   "gold_rid": 143517,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-37218",
+   "gold_rid": 37218,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-10683",
+   "gold_rid": 10683,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-44372",
+   "gold_rid": 44372,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-106396",
+   "gold_rid": 106396,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-246460",
+   "gold_rid": 246460,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-65892",
+   "gold_rid": 65892,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 1,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-314517",
+   "gold_rid": 314517,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-236380",
+   "gold_rid": 236380,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-104963",
+   "gold_rid": 104963,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 2,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-142441",
+   "gold_rid": 142441,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-161135",
+   "gold_rid": 161135,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-264314",
+   "gold_rid": 264314,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-167049",
+   "gold_rid": 167049,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-307360",
+   "gold_rid": 307360,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-200706",
+   "gold_rid": 200706,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 1,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-171461",
+   "gold_rid": 171461,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-285599",
+   "gold_rid": 285599,
+   "fts_hit": true,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-206170",
+   "gold_rid": 206170,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 4,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-37416",
+   "gold_rid": 37416,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-118904",
+   "gold_rid": 118904,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 2,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-144368",
+   "gold_rid": 144368,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-217679",
+   "gold_rid": 217679,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-201033",
+   "gold_rid": 201033,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 7,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-7194",
+   "gold_rid": 7194,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-165536",
+   "gold_rid": 165536,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-313784",
+   "gold_rid": 313784,
+   "fts_hit": false,
+   "sem_hit": true,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-120453",
+   "gold_rid": 120453,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 2,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-147612",
+   "gold_rid": 147612,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-142356",
+   "gold_rid": 142356,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-142240",
+   "gold_rid": 142240,
+   "fts_hit": true,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-175247",
+   "gold_rid": 175247,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 5,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-171532",
+   "gold_rid": 171532,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-130523",
+   "gold_rid": 130523,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-170516",
+   "gold_rid": 170516,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-212450",
+   "gold_rid": 212450,
+   "fts_hit": true,
+   "sem_hit": false,
+   "fts_n": 3,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-185768",
+   "gold_rid": 185768,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-165413",
+   "gold_rid": 165413,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 2,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-211493",
+   "gold_rid": 211493,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 2,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-51",
+   "gold_rid": 51,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-138960",
+   "gold_rid": 138960,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 1,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-120731",
+   "gold_rid": 120731,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 3,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-166702",
+   "gold_rid": 166702,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 3,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-311034",
+   "gold_rid": 311034,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-150518",
+   "gold_rid": 150518,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-226513",
+   "gold_rid": 226513,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-125757",
+   "gold_rid": 125757,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 1,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-180096",
+   "gold_rid": 180096,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-145753",
+   "gold_rid": 145753,
+   "fts_hit": true,
+   "sem_hit": false,
+   "fts_n": 4,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-65412",
+   "gold_rid": 65412,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-147158",
+   "gold_rid": 147158,
+   "fts_hit": false,
+   "sem_hit": true,
+   "fts_n": 3,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-159846",
+   "gold_rid": 159846,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 4,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-139370",
+   "gold_rid": 139370,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-126855",
+   "gold_rid": 126855,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 3,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-198604",
+   "gold_rid": 198604,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 4,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-161249",
+   "gold_rid": 161249,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-164224",
+   "gold_rid": 164224,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 0,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-28",
+   "gold_rid": 28,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-164813",
+   "gold_rid": 164813,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-51748",
+   "gold_rid": 51748,
+   "fts_hit": true,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  },
+  {
+   "task_id": "task-265380",
+   "gold_rid": 265380,
+   "fts_hit": false,
+   "sem_hit": false,
+   "fts_n": 8,
+   "sem_n": 8
+  }
+ ]
+}

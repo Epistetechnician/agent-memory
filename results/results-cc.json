@@ -1,0 +1,17 @@
+{
+  "none": {
+    "correct": 0,
+    "total": 100,
+    "acc": 0.0
+  },
+  "scan": {
+    "correct": 2,
+    "total": 100,
+    "acc": 0.02
+  },
+  "mirror": {
+    "correct": 17,
+    "total": 100,
+    "acc": 0.17
+  }
+}

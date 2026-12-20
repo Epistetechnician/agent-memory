@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-memory"
+version = "0.1.0"
+description = "Evidence-first memory for coding agents — local zero-network SQLite FTS5 mirror CLI plus empirical study."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Shaan Patel" }]
+dependencies = []
+
+[project.scripts]
+agent-memory = "agent_memory:main"
+
+[project.urls]
+Homepage = "https://shaan4d.xyz"
+Repository = "https://github.com/Epistetechnician/agent-memory"
+Issues = "https://github.com/Epistetechnician/agent-memory/issues"
+
+[tool.setuptools]
+py-modules = ["agent_memory"]
